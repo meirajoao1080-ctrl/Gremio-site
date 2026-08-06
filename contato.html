@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Grêmio Foot-Ball Porto Alegrense</title>
+  <meta name="description" content="Entre em contato ou envie sua mensagem de torcedor tricolor.">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__escudo">⚽</span>
+        <span class="logo__texto">Grêmio<br><small>Foot-Ball Porto Alegrense</small></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="historia.html">História</a></li>
+          <li><a href="titulos.html">Títulos</a></li>
+          <li><a href="elenco.html">Elenco</a></li>
+          <li><a href="estadio.html">Arena</a></li>
+          <li><a href="contato.html" class="ativo">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="topo-pagina">
+    <div class="container">
+      <h1>Fale Conosco</h1>
+      <p>Envie sua mensagem, dúvida ou opinião sobre este site de torcedor.</p>
+    </div>
+  </section>
+
+  <main class="container secao">
+
+    <div class="duas-colunas">
+      <div class="bloco-texto">
+        <h2>Informações</h2>
+        <ul class="lista-info">
+          <li><strong>Clube:</strong> Grêmio Foot-Ball Porto Alegrense</li>
+          <li><strong>Endereço:</strong> Av. Padre Leopoldo Brentano, 110 — Humaitá, Porto Alegre — RS</li>
+          <li><strong>Estádio:</strong> Arena do Grêmio</li>
+          <li><strong>E-mail:</strong> contato@exemplo-gremio.com.br</li>
+        </ul>
+        <p>Este é um site desenvolvido para fins de estudo. O formulário abaixo é apenas ilustrativo e não envia mensagens reais.</p>
+      </div>
+
+      <form class="formulario" action="#" method="post">
+        <h2>Envie sua mensagem</h2>
+
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+        <label for="assunto">Assunto</label>
+        <select id="assunto" name="assunto">
+          <option value="elogio">Elogio</option>
+          <option value="sugestao">Sugestão</option>
+          <option value="duvida">Dúvida</option>
+          <option value="outro">Outro</option>
+        </select>
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva sua mensagem aqui..." required></textarea>
+
+        <button type="submit" class="botao">Enviar mensagem</button>
+      </form>
+    </div>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__inner">
+      <div>
+        <h3>Grêmio Foot-Ball Porto Alegrense</h3>
+        <p>Site não oficial, criado para fins educacionais.</p>
+      </div>
+      <nav class="rodape__nav">
+        <a href="index.html">Início</a>
+        <a href="historia.html">História</a>
+        <a href="titulos.html">Títulos</a>
+        <a href="elenco.html">Elenco</a>
+        <a href="estadio.html">Arena</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+    <p class="rodape__copy">Projeto acadêmico desenvolvido no VS Code — Curso de HTML, Alura.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
